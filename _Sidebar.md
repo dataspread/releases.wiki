@@ -4,3 +4,5 @@
     * [[Table value type and INDEX]]
     * [[SQL query]]
     * [[Relational Operators]]
+    * [[User Login]]
+    * [[Asynchronous Evaluation]]
