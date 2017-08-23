@@ -1,6 +1,6 @@
 * [[Home]]
 * How to Use
     * [[Tables]]
+    * [[Table value type and INDEX]]
     * [[SQL query]]
-    * [[Table values and INDEX]]
     * [[Relational Operators]]
